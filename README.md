@@ -12,19 +12,21 @@ Currently, I’m Head of AI at [exactly.ai](https://exactly.ai/).
 
 Previously I co-founded [neural.love](https://neural.love) and [verstka.io](https://verstka.io/en).
 
+## Golden Board
+
+Golden Board is a recent pet project. It’s a self-explaining binary message teaching chess to an unknown recipient without shared language, culture, or prior knowledge of the game.
+
+- [Source code and documentation](https://github.com/arlegotin/golden-board)
+- [Illustrated walkthrough](https://artemlegotin.com/golden-board/)
+
 ## R&D
 
-- [FamilyTiles](https://github.com/arlegotin/FamilyTiles): lossless weight compression for related language models, saving 20% storage on the tested pair; includes CPU and Metal decoders.
-- [Adaptive tree-neurons](https://github.com/arlegotin/adaptive-tree-neurons): grows neural networks with trainable branches inside selected neurons, preserving existing predictions when capacity is added and testing where growth helps.
-- [Counterexample-guided operator coalescing](https://github.com/arlegotin/counterexample-guided-operator-coalescing): tests LLM weight sharing across layers to reduce checkpoint size, using low-rank corrections and difficult inputs to choose which layers to merge.
-- [FAM-Jet](https://github.com/arlegotin/FAM-Jet): compresses event streams for later time-window queries, testing whether retaining event age improves answers within the same storage budget.
-- [Reasoning allocation](https://github.com/arlegotin/reasoning-allocation): tests a learned scheduler for the SCIP optimization solver, choosing search branches and time budgets while counting scheduling overhead against the deadline.
-- [AffineFlow](https://github.com/arlegotin/physical-time-consistency): combines learned robot dynamics with actuator physics to predict motion at different timesteps for planning; evaluated on a simulated arm.
-- [Outcome-aware context allocation](https://github.com/arlegotin/outcome-aware-context-allocation): tests context budgets for question answering. An evidence-first prompt raised correct answers with exact citations from 27 to 103 on 512 benchmark questions.
-- [Customer Pilot Evidence Pack](https://github.com/arlegotin/customer-pilot-evidence-pack): turns search evaluations into offline reports that keep failed requests visible and block provider comparisons when the evidence is incomplete.
-- [ExactKV](https://github.com/arlegotin/ExactKV): a lossless codec for LLM attention caches, showing why reconstruction memory erased the tested storage saving.
-- [Dependency-aware verification](https://github.com/arlegotin/DAV): tests how coding agents should choose between tests, reviews and documentation checks without treating repeated evidence as independent confirmation.
-- [Relational Belief Compilation](https://github.com/arlegotin/RBC): a decision engine that preserves relationships between uncertain facts, acts when all retained interpretations agree, and shows conflicting cases when they don’t.
+I document my experiments and proofs of concept in the [research repository](https://github.com/arlegotin/research). A few recent projects follow.
+
+- [FamilyTiles](https://github.com/arlegotin/FamilyTiles): bit-exact BF16 weight patches with CPU and Metal decoders, saving 20% active-weight storage on a Qwen pair.
+- [Plasticity Frontier](https://github.com/arlegotin/plasticity-frontier): constructs zero-output linear networks that realize prescribed first-step learning maps within norm and parameter budgets, then evaluates the resulting risk frontier on Gaussian regression tasks.
+- [Identifiability Bench](https://github.com/arlegotin/identifiability-bench): develops a reconstruction theorem and exact solver for hidden integer labels in addition relations, then uses 450 LLM calls to test solutions and identify ambiguities.
+- [AffineFlow](https://github.com/arlegotin/physical-time-consistency): learns robot dynamics by analytically integrating actuator lag with just two neural evaluations per step, then compares planning quality against neural ODE and fitted-physics baselines on simulated robotic arms.
 
 ## Agentic coding tools
 
